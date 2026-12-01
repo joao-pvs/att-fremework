@@ -1,0 +1,21 @@
+h1{
+    color:#495d4c;
+}
+
+input{
+    border:5px #495d4c solid;
+    border: 5px double #495d4c;
+}
+
+#cadastrar {
+    background-color: #495d4c;
+    color: white;
+    border: 5px double white;
+    transition: 0.3s; 
+}
+
+#cadastrar:hover {
+    background-color: white;
+    color: #495d4c;
+     border: 5px double #495d4c;
+}
