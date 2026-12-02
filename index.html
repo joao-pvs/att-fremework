@@ -7,38 +7,42 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="icon" href="assests/imagens/iconeurl.jpg">
     <link rel="stylesheet" href="assests/css/style.css">
+    <link rel="stylesheet" href="path/to/font-awesome/css/font-awesome.min.css">
 </head>
 <body >
     <header class="container-fluid ">
         <div class="d-flex justify-content-center align-items-center img-fluid">
-            <img src="assests/imagens/floravivre.jpg" alt="">
+            <img src="assests/imagens/floravivrepng.png" alt="">
         </div>
     </header>
     
     <div class="position-relative row align-items-center ">
        
-          <div class="d-flex justify-content-center align-items-center img-fluid col">
-                    <img src="assests/imagens/logo.jpg" alt="" id="logo">
+          <div class="d-flex justify-content-center align-items-center img-fluid col-6 ">
+                    <img src="assests/imagens/image_fb356255.png" alt="" id="logo">
                 </div>
 
+            <div class="d-flex flex-column  d-flex justify-content-center align-items-center col-6 ">
 
-            <div class="d-flex flex-column  d-flex justify-content-center align-items-center col">
-                 <div class="d-flex justify-content-center align-items-center">
-                    <h1>Cadastre-se</h1>
+                    
+                        <div class="d-flex justify-content-center align-items-center ">
+                            <h1>Cadastre-se</h1>
+                        </div>
+
+                        <input type="text" placeholder="Nome Completo*" id="nome" class="mb-3 w-50 p-3 rounded-5 ">
+                        <input type="email" placeholder="Email*" id="email" class="mb-3 w-50 p-3 rounded-5 ">
+                        <input type="password" placeholder="Senha*" id="senha" class="mb-3 w-50 p-3 rounded-5 ">
+                        <input type="password" placeholder="Confirmar Senha*" id="confirm" class="mb-3 w-50 p-3 rounded-5 ">
+                        <button id="cadastrar" onclick="cadastrarPessoa()" class="mb-3 w-50 p-3 rounded-5 ">Cadastrar</button>
+                   
+                    
+                </div>
                 </div>
 
-                <input type="text" placeholder="Nome Completo" id="nome" class="mb-3 w-50 p-3 rounded-5">
-                <input type="email" placeholder="Email" id="email" class="mb-3 w-50 p-3 rounded-5">
-                <input type="password" placeholder="Senha" id="senha" class="mb-3 w-50 p-3 rounded-5">
-                <input type="password" placeholder="Confirmar Senha" id="confirm" class="mb-3 w-50 p-3 rounded-5">
-                <button id="cadastrar" onclick="cadastrarPessoa()" class=" mb-3 w-50 p-3 rounded-5">Cadastrar</button>
-            </div>
+                <footer class="row row-cols-4 d-flex d-flex align-items-center d-flex justify-content-center">
+                   <p class="d-flex justify-content-center " > ©Todos os direitos reservados</p>
+                </footer>
 
-        
-              
-       
-    </div>
-
-    <script src="assests/javascript/scrip.js"></script>
+    <script src="assests/javascript/scrip.js "></script>
 </body>
 </html>

@@ -35,4 +35,3 @@ function cadastrarPessoa(){
     campo.value = "";
   });  
 };
-

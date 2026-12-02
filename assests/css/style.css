@@ -15,11 +15,11 @@ input{
 }
 
 header{
-    background-color: #f8faf4;
+    background-color: #a0844b ;
     img{
         width: 300px ;
     }
-    box-shadow:0px 0px  4px gray;
+   
 }
 
 
@@ -37,9 +37,17 @@ header{
 }
 
 
-
-
 #logo{
  width: 700px;  
-    height: auto;
+
 }
+
+
+footer{
+    background-color: #a0844b;
+    color: #f8faf4;
+    img{
+        width: 100px;
+    }
+}
+
