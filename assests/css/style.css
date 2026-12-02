@@ -1,3 +1,7 @@
+body{
+    background-color:#f8faf4;
+    
+}
 h1{
     color:#495d4c;
 }
@@ -5,7 +9,19 @@ h1{
 input{
     border:5px #495d4c solid;
     border: 5px double #495d4c;
+    background-color: #f8faf4;
+    color: #495d4c;
+    width:600px;
 }
+
+header{
+    background-color: #f8faf4;
+    img{
+        width: 300px ;
+    }
+    box-shadow:0px 0px  4px gray;
+}
+
 
 #cadastrar {
     background-color: #495d4c;
@@ -18,4 +34,12 @@ input{
     background-color: white;
     color: #495d4c;
      border: 5px double #495d4c;
+}
+
+
+
+
+#logo{
+ width: 700px;  
+    height: auto;
 }
